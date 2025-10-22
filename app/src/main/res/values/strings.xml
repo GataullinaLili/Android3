@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Android1</string>
+    <string name="pas">Пароль</string>
+    <string name="dobro">Добро пожаловать в магазин цветов!</string>
+    <string name="flowers_fresh">Свежие цветы с доставкой в тот же день</string>
+
+</resources>
